@@ -1,0 +1,1212 @@
+
+:root {
+  --red: #ed6470;
+  --dark-red: #c84d60;
+  --green: #5eaa80;
+  --yellow: #ffd36a;
+  --cream: #fff8f0;
+  --pink: #ffe5e8;
+  --text: #51404a;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, .logo {
+  font-family: 'Baloo 2', cursive;
+}
+
+.navbar {
+  height: 75px;
+  padding: 0 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fffdfb;
+  position: relative;
+  z-index: 10;
+}
+
+.logo {
+  text-decoration: none;
+  color: var(--dark-red);
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.nav-label {
+  color: #a58b8d;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.hero {
+  min-height: 650px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 75px 20px;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #ffe8e9, #fff2d9, #e5f5e9);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+}
+
+.top-label, .section-label {
+  color: var(--dark-red);
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.christmas-art {
+  font-size: 105px;
+  line-height: 1.3;
+  animation: float 3s ease-in-out infinite;
+  filter: drop-shadow(0 10px 10px #b68a6840);
+}
+
+.hero h1 {
+  color: #b84c61;
+  font-size: clamp(45px, 8vw, 75px);
+  line-height: 1.05;
+  font-weight: 800;
+  margin: 15px 0;
+}
+
+.hero h1 span {
+  color: #559b70;
+}
+
+.hero-description {
+  max-width: 510px;
+  margin: 20px auto 30px;
+  color: #806d72;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.main-button {
+  display: inline-block;
+  background: var(--red);
+  color: white;
+  padding: 16px 28px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 900;
+  box-shadow: 0 7px 18px #ed647044;
+  transition: .3s;
+}
+
+.main-button:hover {
+  transform: translateY(-5px);
+  background: var(--dark-red);
+}
+
+.hero-bottom {
+  margin-top: 35px;
+  font-size: 25px;
+}
+
+.hero-decoration {
+  position: absolute;
+  font-size: 45px;
+  animation: float 4s ease-in-out infinite;
+}
+
+.decoration-one {
+  top: 18%;
+  left: 12%;
+}
+
+.decoration-two {
+  top: 25%;
+  right: 13%;
+}
+
+.decoration-three {
+  bottom: 18%;
+  right: 15%;
+}
+
+.message-section, .wishes-section {
+  padding: 90px 20px;
+  text-align: center;
+}
+
+.message-section h2, .wishes-section h2 {
+  font-size: clamp(30px, 5vw, 42px);
+  color: #b84c61;
+  margin-bottom: 35px;
+}
+
+.letter-card {
+  background: white;
+  max-width: 760px;
+  margin: auto;
+  padding: 45px;
+  border-radius: 25px;
+  box-shadow: 0 12px 35px #a56d6d15;
+  text-align: left;
+  border: 2px solid #ffe1e2;
+  line-height: 1.9;
+  color: #77636a;
+}
+
+.letter-card p {
+  margin-bottom: 17px;
+}
+
+.letter-decoration {
+  text-align: center;
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+.letter-signature {
+  color: #b84c61;
+  font-weight: 800;
+  padding-top: 15px;
+}
+
+.letter-signature span {
+  color: #559b70;
+}
+
+.wishes-section {
+  background: #fff0e8;
+}
+
+.wishes-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  max-width: 1050px;
+  margin: 40px auto 0;
+}
+
+.wish-card {
+  padding: 30px 20px;
+  border-radius: 22px;
+  transition: .3s;
+}
+
+.wish-card:hover {
+  transform: translateY(-8px);
+}
+
+.wish-card div {
+  font-size: 43px;
+  margin-bottom: 10px;
+}
+
+.wish-card h3 {
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.wish-card p {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.pink { background: #ffe0e5; }
+.yellow { background: #fff0c9; }
+.green { background: #dff3e4; }
+.blue { background: #e1efff; }
+
+.gift-section {
+  padding: 90px 20px;
+  text-align: center;
+}
+
+.gift-card {
+  max-width: 700px;
+  margin: auto;
+  padding: 50px 25px;
+  background: white;
+  border: 3px dashed #f3b5b7;
+  border-radius: 30px;
+  box-shadow: 0 12px 35px #a56d6d12;
+}
+
+.gift-card h2 {
+  color: #b84c61;
+  font-size: 38px;
+}
+
+.gift-card > p {
+  margin: 12px 0 25px;
+  color: #8d7a80;
+}
+
+.gift-button {
+  border: none;
+  background: #fff0d3;
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  font-size: 65px;
+  cursor: pointer;
+  transition: .3s;
+  animation: float 2.5s infinite;
+}
+
+.gift-button:hover {
+  transform: scale(1.12) rotate(8deg);
+}
+
+.surprise {
+  margin: 30px auto 0;
+  max-width: 450px;
+  padding: 25px;
+  border-radius: 20px;
+  background: #fff0f1;
+  animation: appear .5s ease;
+}
+
+.surprise-icon {
+  font-size: 45px;
+}
+
+.surprise h3 {
+  color: #c84d60;
+  font-size: 25px;
+  margin: 10px 0;
+}
+
+.surprise p {
+  line-height: 1.8;
+  color: #806d72;
+  margin-bottom: 15px;
+}
+
+.hidden {
+  display: none;
+}
+
+.final-section {
+  text-align: center;
+  padding: 85px 20px;
+  background: linear-gradient(135deg, #dff3e4, #fff0d3);
+}
+
+.final-stars {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.final-section h2 {
+  font-size: clamp(30px, 5vw, 45px);
+  color: #559b70;
+}
+
+.final-section p {
+  margin: 15px 0 25px;
+  color: #806d72;
+}
+
+.final-decoration {
+  font-size: 40px;
+}
+
+footer {
+  padding: 25px 15px;
+  text-align: center;
+  background: #b84c61;
+  color: white;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.snowflake {
+  position: fixed;
+  top: -20px;
+  z-index: 20;
+  pointer-events: none;
+  color: white;
+  text-shadow: 0 1px 4px #aaa;
+  animation: snowfall linear forwards;
+}
+
+@keyframes snowfall {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: .2;
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 750px) {
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .logo {
+    font-size: 18px;
+  }
+
+  .nav-label {
+    font-size: 10px;
+  }
+
+  .hero {
+    min-height: 600px;
+  }
+
+  .christmas-art {
+    font-size: 85px;
+  }
+
+  .hero-decoration {
+    font-size: 30px;
+  }
+
+  .decoration-one { left: 5%; }
+  .decoration-two { right: 5%; }
+
+  .wishes-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .letter-card {
+    padding: 28px 22px;
+  }
+
+  .gift-card {
+    padding: 40px 18px;
+  }
+}
+
+@media (max-width: 380px) {
+  .nav-label {
+    display: none;
+  }
+
+  .wishes-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+.choice-description {
+  color: #806d72;
+  margin: -15px auto 35px;
+  max-width: 500px;
+  line-height: 1.8;
+}
+
+.recipient-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.recipient-card {
+  border: 2px solid transparent;
+  border-radius: 25px;
+  padding: 30px 15px;
+  cursor: pointer;
+  font-family: 'Nunito', sans-serif;
+  transition: .3s ease;
+  color: #51404a;
+}
+
+.recipient-card:hover {
+  transform: translateY(-9px);
+  box-shadow: 0 12px 25px #00000012;
+}
+
+.recipient-card > span {
+  display: block;
+  font-size: 55px;
+  margin-bottom: 12px;
+}
+
+.recipient-card h3 {
+  font-family: 'Baloo 2', cursive;
+  font-size: 27px;
+  margin-bottom: 5px;
+}
+
+.recipient-card p {
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.recipient-card small {
+  display: inline-block;
+  padding: 9px 17px;
+  border-radius: 30px;
+  background: white;
+  font-weight: 800;
+}
+
+.recipient-card.family {
+  background: #ffe5e8;
+  border-color: #ffc8d0;
+}
+
+.recipient-card.friends {
+  background: #e1efff;
+  border-color: #c4ddfa;
+}
+
+.recipient-card.mommy {
+  background: #fff0cc;
+  border-color: #f8df9e;
+}
+
+#messageDisplay {
+  margin-top: 40px;
+  animation: appear .5s ease;
+}
+
+#messageDisplay h2 {
+  text-align: center;
+  font-family: 'Baloo 2', cursive;
+  color: #b84c61;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+#messageText {
+  line-height: 1.9;
+  white-space: pre-line;
+}
+
+.back-button {
+  display: block;
+  margin: 25px auto 0;
+  border: none;
+  background: #ed6470;
+  color: white;
+  border-radius: 30px;
+  padding: 13px 22px;
+  font-weight: 800;
+  font-family: 'Nunito', sans-serif;
+  cursor: pointer;
+}
+
+.back-button:hover {
+  background: #c84d60;
+}
+
+@media(max-width: 650px) {
+  .recipient-grid {
+    grid-template-columns: 1fr;
+    max-width: 350px;
+  }
+
+  .recipient-card {
+    padding: 22px 15px;
+  }
+
+  .recipient-card > span {
+    font-size: 45px;
+  }
+}
+
+/* PAGE NAVIGATION */
+
+.page {
+  display: none;
+  min-height: 75vh;
+}
+
+.page.active {
+  display: block;
+  animation: pageAppear .45s ease;
+}
+
+@keyframes pageAppear {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-container {
+  min-height: 75vh;
+  padding: 75px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.page-container > h1 {
+  color: #b84c61;
+  font-size: clamp(30px, 5vw, 45px);
+}
+
+.page-container .letter-card {
+  width: 100%;
+  max-width: 760px;
+}
+
+.page-container .letter-card h1 {
+  color: #b84c61;
+  font-family: 'Baloo 2', cursive;
+  font-size: 34px;
+  margin-bottom: 25px;
+}
+
+#messageText {
+  text-align: left;
+  white-space: pre-line;
+  line-height: 1.9;
+}
+
+.back-button {
+  margin-top: 30px;
+}
+
+#choices .recipient-grid {
+  width: 100%;
+  margin: 35px auto;
+}
+
+#giftPage .gift-card {
+  width: 100%;
+}
+
+/* Keep the footer on every screen */
+footer {
+  position: relative;
+}
+
+.mommy-photo {
+  width: 115px;
+  height: 115px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid white;
+  outline: 3px solid #f2c76c;
+  margin-bottom: 15px;
+  box-shadow: 0 6px 18px #00000018;
+}
+
+.recipient-card.mommy {
+  background: linear-gradient(145deg, #fff0cc, #ffe1e5);
+}
+.message-photo {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 25px;
+  border: 6px solid white;
+  outline: 3px solid #e9bd62;
+  box-shadow: 0 8px 25px #00000020;
+  margin: 0 auto 25px;
+  display: block;
+}
+.friends-photo {
+  width: 115px;
+  height: 115px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid white;
+  outline: 3px solid #8db9e8;
+  margin-bottom: 15px;
+  box-shadow: 0 6px 18px #00000018;
+}
+.recipient-card.cousin {
+  background: #e8f5e9;
+  border-color: #b9dfbd;
+}
+.snow-container {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 100;
+}
+
+.snowflake {
+  position: absolute;
+  top: -30px;
+  color: #ffffff;
+  opacity: 1;
+  text-shadow: 0 0 5px #55aaff, 0 0 12px #ffffff;
+  animation: snowFall linear forwards;
+  pointer-events: none;
+}
+
+@keyframes snowFall {
+  from {
+    transform: translateY(0) rotate(0deg);
+    opacity: 1;
+  }
+
+  to {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: 0.8;
+  }
+}
+
+/* =================================
+   COUSIN SELECTION PAGE
+================================= */
+
+#cousinChoices {
+  padding: 65px 20px;
+  text-align: center;
+  background: linear-gradient(
+    135deg,
+    #fff8f0,
+    #e8f5e9,
+    #fff0f1
+  );
+}
+
+#cousinChoices h1 {
+  color: #b84c61;
+  font-size: clamp(32px, 6vw, 45px);
+  margin-bottom: 10px;
+}
+
+#cousinChoices .section-subtitle {
+  color: #806d72;
+  margin-bottom: 35px;
+  line-height: 1.7;
+}
+
+.cousin-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  max-width: 1050px;
+  margin: 0 auto 40px;
+}
+
+.cousin-card {
+  background: white;
+  border: 2px solid #f7d9d9;
+  border-radius: 23px;
+  padding: 25px 12px;
+  cursor: pointer;
+  font-family: 'Nunito', sans-serif;
+  color: var(--text);
+  box-shadow: 0 7px 20px #a56d6d12;
+  transition: .3s ease;
+}
+
+.cousin-card:hover {
+  transform: translateY(-8px);
+  border-color: #ed6470;
+  box-shadow: 0 12px 25px #ed647033;
+}
+
+.cousin-avatar {
+  width: 85px;
+  height: 85px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #ffe1e5, #fff0cc);
+  border: 4px solid white;
+  outline: 3px solid #f2c76c;
+  color: #b84c61;
+  font-family: 'Baloo 2', cursive;
+  font-size: 38px;
+  font-weight: 800;
+  box-shadow: 0 5px 15px #00000015;
+}
+
+.cousin-card h3 {
+  font-size: 21px;
+  color: #b84c61;
+  margin-bottom: 12px;
+}
+
+.cousin-card small {
+  display: inline-block;
+  background: #fff0f1;
+  color: #c84d60;
+  padding: 8px 13px;
+  border-radius: 30px;
+  font-weight: 800;
+  font-size: 11px;
+}
+
+/* TABLET */
+@media (max-width: 850px) {
+  .cousin-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 550px) {
+  #cousinChoices {
+    padding: 45px 15px;
+  }
+
+  .cousin-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 13px;
+  }
+
+  .cousin-card {
+    padding: 20px 8px;
+  }
+
+  .cousin-avatar {
+    width: 72px;
+    height: 72px;
+    font-size: 32px;
+  }
+
+  .cousin-card h3 {
+    font-size: 19px;
+  }
+}
+
+/* COUSIN PROFILE PICTURES */
+
+.cousin-photo {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid white;
+  outline: 3px solid #f2c76c;
+  margin: 0 auto 15px;
+  display: block;
+  box-shadow: 0 6px 18px #00000018;
+}
+
+.cousin-message-photo {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 25px;
+  border: 6px solid white;
+  outline: 3px solid #f2c76c;
+  box-shadow: 0 8px 25px #00000020;
+  margin: 0 auto 25px;
+  display: block;
+}
+
+.cousin-card:hover .cousin-photo {
+  transform: scale(1.06);
+  transition: .3s ease;
+}
+
+/* ==================================
+   FRIENDS SELECTION PAGE
+================================== */
+
+
+/* Friends page heading */
+
+#friendsChoices h1 {
+  color: #477eaa;
+  font-family: 'Baloo 2', cursive;
+  font-size: clamp(32px, 6vw, 45px);
+  margin-bottom: 10px;
+}
+
+/* Small description */
+
+#friendsChoices .section-subtitle {
+  color: #71869a;
+  max-width: 450px;
+  margin: 0 auto 35px;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+/* Four evenly organized cards */
+
+#friendsChoices .cousin-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+  width: 100%;
+  max-width: 950px;
+  margin: 0 auto 40px;
+  align-items: stretch;
+}
+
+/* Individual friend cards */
+
+#friendsChoices .cousin-card {
+  min-width: 0;
+  min-height: 205px;
+  padding: 24px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.95);
+  border: 2px solid #d7e9fa;
+  border-radius: 24px;
+  box-shadow: 0 7px 20px rgba(85, 130, 170, 0.10);
+  transition: all 0.3s ease;
+}
+
+#friendsChoices .cousin-card:hover {
+  transform: translateY(-7px);
+  border-color: #8db9e8;
+  box-shadow: 0 12px 25px rgba(85, 130, 170, 0.18);
+}
+
+/* Friend photos */
+
+#friendsChoices .cousin-photo {
+  width: 100px;
+  height: 100px;
+  flex-shrink: 0;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid white;
+  outline: 3px solid #a8c9eb;
+  margin: 0 auto 15px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* Friend names */
+
+#friendsChoices .cousin-card h3 {
+  color: #477eaa;
+  font-size: 21px;
+  margin-bottom: 10px;
+}
+
+/* Open message label */
+
+#friendsChoices .cousin-card small {
+  background: #eaf4ff;
+  color: #477eaa;
+  padding: 8px 14px;
+  border-radius: 30px;
+  font-size: 11px;
+}
+
+/* Back button */
+
+#friendsChoices .main-button {
+  border: none;
+  cursor: pointer;
+  font-family: 'Nunito', sans-serif;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+/* Tablet */
+
+@media (max-width: 850px) {
+  #friendsChoices .cousin-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 550px;
+    gap: 18px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+  #friendsChoices {
+    padding: 45px 15px;
+  }
+
+  #friendsChoices .cousin-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+  }
+
+  #friendsChoices .cousin-card {
+    min-height: 185px;
+    padding: 18px 8px;
+    border-radius: 20px;
+  }
+
+  #friendsChoices .cousin-photo {
+    width: 78px;
+    height: 78px;
+  }
+
+  #friendsChoices .cousin-card h3 {
+    font-size: 18px;
+  }
+
+  #friendsChoices .cousin-card small {
+    font-size: 10px;
+    padding: 7px 10px;
+  }
+  /* Show Friends page only when it is active */
+#friendsChoices.page.active {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+}
+/* TOP NAVIGATION */
+.navbar {
+  position: sticky;
+  top: 0;
+  min-height: 75px;
+  height: auto;
+  padding: 12px 5%;
+  gap: 15px;
+  flex-wrap: wrap;
+  background: #fffdfb;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+.top-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.top-navigation button {
+  border: none;
+  background: #ffe8e9;
+  color: #b84c61;
+  padding: 10px 16px;
+  border-radius: 25px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.top-navigation button:hover {
+  background: #ed6470;
+  color: white;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    justify-content: center;
+    padding: 12px 10px;
+  }
+
+  .logo {
+    font-size: 20px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .top-navigation {
+    width: 100%;
+    gap: 7px;
+  }
+
+  .top-navigation button {
+    padding: 8px 11px;
+    font-size: 11px;
+  }
+}
+/* Hide navigation on the intro page */
+#mainNavbar {
+  display: none;
+}
+
+/* Show navigation after entering the website */
+#mainNavbar.show-navbar {
+  display: flex;
+}
+/* ==================================
+   CHRISTMAS MESSAGE CARD REVEAL
+================================== */
+
+.message-reveal {
+  animation: christmasMessageReveal 0.9s
+    cubic-bezier(0.22, 1, 0.36, 1) both;
+  transform-origin: center;
+}
+
+@keyframes christmasMessageReveal {
+  0% {
+    opacity: 0;
+    transform: translateY(45px) scale(0.88);
+    filter: blur(8px);
+  }
+
+  60% {
+    opacity: 1;
+    filter: blur(0);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+
+/* =========================================
+   REALISTIC CHRISTMAS ENVELOPE OPENING
+========================================= */
+
+.letter-envelope {
+  position: relative;
+  width: 100%;
+  max-width: 760px;
+  margin: auto;
+  padding: 55px 12px 15px;
+  background: linear-gradient(145deg, #c84d60, #ed6470);
+  border-radius: 18px;
+  box-shadow: 0 15px 35px #a56d6d30;
+  perspective: 1200px;
+}
+
+/* Envelope flap */
+.letter-envelope::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100px;
+  background: linear-gradient(135deg, #f28b91, #c84d60);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  transform-origin: top center;
+  z-index: 3;
+  pointer-events: none;
+}
+
+/* Heart seal */
+.letter-envelope::after {
+  content: "❤️";
+  position: absolute;
+  top: 57px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 25px;
+  z-index: 4;
+  pointer-events: none;
+}
+
+/* Letter inside envelope */
+.letter-envelope .letter-card {
+  position: relative;
+  z-index: 1;
+  opacity: 0;
+  transform: translateY(65px) scale(.94);
+}
+
+/* Open the envelope flap */
+.letter-envelope.envelope-opening::before {
+  animation: christmasFlapOpen .8s ease-in-out forwards;
+}
+
+/* Slide the letter out */
+.letter-envelope.envelope-opening .letter-card {
+  animation: christmasLetterSlide 1.1s
+    cubic-bezier(.22, 1, .36, 1) .55s forwards;
+}
+
+/* Remove seal during opening */
+.letter-envelope.envelope-opening::after {
+  animation: christmasSealFade .35s ease forwards;
+}
+
+/* Flap animation */
+@keyframes christmasFlapOpen {
+  0% {
+    transform: rotateX(0deg);
+    opacity: 1;
+  }
+
+  100% {
+    transform: rotateX(180deg);
+    opacity: 0;
+  }
+}
+
+/* Letter sliding out */
+@keyframes christmasLetterSlide {
+  0% {
+    opacity: 0;
+    transform: translateY(65px) scale(.94);
+  }
+
+  70% {
+    opacity: 1;
+    transform: translateY(-12px) scale(1.01);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Heart seal disappears */
+@keyframes christmasSealFade {
+  to {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .letter-envelope::before,
+  .letter-envelope::after,
+  .letter-envelope .letter-card {
+    animation: none !important;
+    opacity: 1;
+    transform: none;
+  }
+}

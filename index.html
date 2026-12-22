@@ -1,0 +1,334 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff3e9">
+  <title>Christmas With Love ❤️</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="snow-container" id="snow"></div>
+<header class="navbar" id="mainNavbar">
+
+  <a href="#" class="logo" onclick="showPage('home'); return false;">
+    🎄 Christmas With Love
+  </a>
+
+<nav class="top-navigation">
+  <button onclick="openRecipientCard('mommyCard')">Mommy ❤️</button>
+  <button onclick="openRecipientCard('familyCard')">Family 👨‍👩‍👧‍👦</button>
+  <button onclick="openRecipientCard('friendsCard')">Friends 🧑‍🤝‍🧑</button>
+  <button onclick="openRecipientCard('cousinCard')">Cousins 👫</button>
+</nav>
+
+</header>
+  <main>
+
+    <!-- PAGE 1: HOME -->
+    <section class="page active" id="home">
+
+      <div class="hero">
+        <div class="hero-decoration decoration-one">🎁</div>
+        <div class="hero-decoration decoration-two">⭐</div>
+        <div class="hero-decoration decoration-three">🍭</div>
+
+        <div class="hero-content">
+          <div class="top-label">✨ A SPECIAL CHRISTMAS GREETING ✨</div>
+
+          <div class="christmas-art">🎄</div>
+
+          <h1>Merry Christmas,<br>
+            <span>From</span>
+            <span>Rey Mark Samillano</span>
+          </h1>
+
+          <p class="hero-description">
+            A little Christmas surprise filled with love,
+            happiness, and heartfelt messages.
+          </p>
+
+          <button class="main-button" onclick="showPage('choices')">
+            Open Message 💌
+          </button>
+
+          <div class="hero-bottom">❄️ 🎅 ❄️</div>
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- PAGE 2: CHOICES -->
+    <section class="page" id="choices">
+
+      <div class="page-container">
+
+        <div class="section-label">💌 CHRISTMAS GREETINGS</div>
+
+       
+      
+<div class="recipient-grid">
+
+  <!-- FIRST: MOMMY -->
+ 
+<button class="recipient-card mommy"
+  id="mommyCard"
+  onclick="showMessage('mommy')">
+
+  <img src="images/mommy.jpg"
+       alt="Mommy"
+       class="mommy-photo">
+
+  <h3>Mommy ❤️</h3>
+  <p>For my beloved mommy</p>
+  <small>Open Message 💌</small>
+
+</button>
+
+
+  <!-- SECOND: FAMILY -->
+  <button class="recipient-card family"
+  id="familyCard"
+  onclick="showMessage('family')">
+    <span>👨‍👩‍👧‍👦</span>
+    <h3>Family</h3>
+    <p>For my beloved family</p>
+    <small>Open Message 💌</small>
+  </button>
+
+<!-- THIRD: FRIENDS -->
+<button class="recipient-card friends"
+  id="friendsCard"
+  onclick="showPage('friendsChoices')">
+
+  <span>🧑‍🤝‍🧑</span>
+  <h3>Friends</h3>
+  <p>For my wonderful friends</p>
+  <small>Open message💌</small>
+
+</button>
+
+  <!-- THIRD: COUSIN -->
+<button class="recipient-card cousin"
+  id="cousinCard"
+  onclick="showPage('cousinChoices')">
+  <span>👫</span>
+  <h3>Cousins</h3>
+  <p>For my beloved cousins</p>
+  <small>Open message💌</small>
+</button>
+</div>
+
+      </div> <!-- End page-container -->
+
+    </section>
+
+
+    <!-- PAGE 3: PERSONALIZED MESSAGE -->
+    <section class="page" id="messagePage">
+
+      <div class="page-container">
+
+        <div class="letter-envelope">
+  <div class="letter-card">
+          <img id="cousinMessagePhoto"
+     class="cousin-message-photo"
+     alt="Cousin picture"
+     style="display: none;">
+         <img id="messagePhoto"
+     src="images/mommy.jpg"
+     alt="Mommy"
+     class="message-photo"
+     style="display: none;">
+<img id="friendMessagePhoto"
+     class="cousin-message-photo"
+     alt="Friend picture"
+     style="display: none;">
+
+          <div class="letter-decoration" id="messageEmoji">❤️</div>
+
+          <div class="section-label">✨ A MESSAGE FROM THE HEART</div>
+
+          <h1 id="messageTitle"></h1>
+
+          <div id="messageText"></div>
+
+          <p class="letter-signature">
+            With lots of love,<br>
+            <span>Reymark ❤️</span>
+          </p>
+
+         <button class="back-button"
+  onclick="goBackFromMessage()">
+  ← Back
+</button>
+ 
+           </div>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- PAGE 4: CHRISTMAS GIFT -->
+    <section class="page" id="giftPage">
+
+      <div class="page-container">
+
+        <div class="gift-card">
+
+          <div class="section-label">🎁 A LITTLE SURPRISE</div>
+
+          <h1>There's a Gift for You!</h1>
+
+          <p>Click the gift to reveal a special surprise.</p>
+
+          <button class="gift-button" id="giftButton">🎁</button>
+
+          <div id="surprise" class="surprise hidden">
+            <div class="surprise-icon">💖</div>
+            <h2>The Greatest Gift Is Family!</h2>
+            <p>
+              No present could ever replace the love and happiness
+              of having you in my life. Thank you!
+            </p>
+            <div>🎄 Merry Christmas! 🎄</div>
+          </div>
+
+          <button class="back-button" onclick="showPage('home')">
+            ← Back to Home
+          </button>
+
+        </div>
+
+      </div>
+
+    </section>
+
+<!-- COUSIN SELECTION PAGE -->
+<section class="page" id="cousinChoices">
+
+  <div class="section-label">🎄 SPECIAL CHRISTMAS GREETINGS</div>
+  <h1>For My Cousin ❤️</h1>
+  <p class="section-subtitle">
+    Select your name to open your Christmas message!
+  </p>
+
+<div class="cousin-grid">
+
+  <button class="cousin-card" onclick="showCousinMessage(0)">
+    <img src="cousins/bebe.jpg" alt="Bebe" class="cousin-photo">
+    <h3>Bebe</h3>
+    <small>Open Message 💌</small>
+  </button>
+
+  <button class="cousin-card" onclick="showCousinMessage(1)">
+    <img src="cousins/emem.jpg" alt="Em-em" class="cousin-photo">
+    <h3>Em-em</h3>
+    <small>Open Message 💌</small>
+  </button>
+
+  <button class="cousin-card" onclick="showCousinMessage(2)">
+    <img src="cousins/princess.jpg" alt="Princess" class="cousin-photo">
+    <h3>Princess</h3>
+    <small>Open Message 💌</small>
+  </button>
+
+  <button class="cousin-card" onclick="showCousinMessage(3)">
+    <img src="cousins/inin.jpg" alt="In-in" class="cousin-photo">
+    <h3>En-en</h3>
+    <small>Open Message 💌</small>
+  </button>
+
+  <button class="cousin-card" onclick="showCousinMessage(4)">
+    <img src="cousins/beji.jpg" alt="Beji" class="cousin-photo">
+    <h3>Beji</h3>
+    <small>Open Message 💌</small>
+  </button>
+
+
+  <button class="cousin-card" onclick="showCousinMessage(5)">
+    <img src="cousins/iya.jpg" alt="Iya" class="cousin-photo">
+    <h3>Eya</h3>
+    <small>Open Message 💌</small>
+  </button>
+
+   <button class="cousin-card" onclick="showCousinMessage(6)">
+    <img src="cousins/kadong.jpg" alt="Kadong" class="cousin-photo">
+    <h3>Kadong</h3>
+    <small>Open Message 💌</small>
+  </button>
+
+</div>
+
+
+  <button class="main-button" onclick="showPage('choices')">
+    ← Back to Christmas Greetings
+  </button>
+
+</section>
+
+<!-- FRIENDS SELECTION PAGE -->
+<section class="page" id="friendsChoices">
+
+  <div class="section-label">🎄 SPECIAL CHRISTMAS GREETINGS</div>
+  <p class="section-subtitle">
+    Select your name to open your Christmas message!
+  </p>
+
+  <div class="cousin-grid">
+
+    <button class="cousin-card" onclick="showFriendMessage(0)">
+      <img src="friends/mike.jpg" alt="Mike" class="cousin-photo">
+      <h3>Mike</h3>
+      <small>Open Message 💌</small>
+    </button>
+
+    <button class="cousin-card" onclick="showFriendMessage(1)">
+      <img src="friends/nash.jpg" alt="Nash" class="cousin-photo">
+      <h3>Nash</h3>
+      <small>Open Message 💌</small>
+    </button>
+
+    <button class="cousin-card" onclick="showFriendMessage(2)">
+      <img src="friends/thata.jpg" alt="Thata" class="cousin-photo">
+      <h3>Thata</h3>
+      <small>Open Message 💌</small>
+    </button>
+
+    <button class="cousin-card" onclick="showFriendMessage(3)">
+      <img src="friends/jovelyn.jpg" alt="Jovelyn" class="cousin-photo">
+      <h3>Jovelyn</h3>
+      <small>Open Message 💌</small>
+    </button>
+
+  </div>
+
+  <button class="main-button" onclick="showPage('choices')">
+    ← Back to Christmas Greetings
+  </button>
+
+</section>
+
+  </main>
+
+  <footer>
+    <p>Made with ❤️ and Christmas magic</p>
+    <p>© 2026 Christmas With Love</p>
+  </footer>
+
+
+  <audio id="bgMusic" loop preload="auto">
+    <source src="audio/christmas.mp3" type="audio/mpeg">
+  </audio>
+
+   <script src="script.js"></script>
+</body>
+</html>
